@@ -11,8 +11,6 @@ Some of windows have non visible values
 
 ![Modify Creature Properties](images/246.png)
 
-![Misc](images/249.png)
-
 ![Modify Room Properties](images/251.png)
 
 ![Modify Door Properties](images/254.png)
