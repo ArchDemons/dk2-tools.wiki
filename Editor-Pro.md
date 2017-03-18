@@ -40,3 +40,7 @@ Some of windows have non visible values
 How see this forms and change them:
 
 [Resource Hacker](soft/resource_hacker.zip)
+
+or 
+
+[Official Site](http://www.angusj.com/resourcehacker/)
